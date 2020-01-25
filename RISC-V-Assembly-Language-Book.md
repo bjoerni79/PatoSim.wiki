@@ -1,0 +1,3 @@
+The simulator supports the input formats as specified in the book "RISC-V Assembly Language" by Anthony J. Dos Reis. 
+
+...TODO...
